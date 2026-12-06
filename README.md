@@ -1,5 +1,9 @@
 # THE WORLD IN ONE DAY — 6 DECEMBER 2026
 
+[![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/Zaianlpfp/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/Zaianlpfp/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+
 make.fun entry for **news-image-20261206** — "Sum up 6 December's world news
 in one image". A program that writes one 1024×1024 newspaper front page to
 `/output/entry.png`.
